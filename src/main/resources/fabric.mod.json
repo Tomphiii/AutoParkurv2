@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autoparkour",
+  "version": "${version}",
+  "name": "AutoParkour AI v2",
+  "description": "Plně autonomní AI parkour engine s MPC simulací vanilla fyziky, detekcí generovaných bloků, rozběhem na 3b+1y/4b a neo-jumpy pro Minecraft 26.3.",
+  "authors": ["AutoParkour"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cz.autoparkour.AutoParkourClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
